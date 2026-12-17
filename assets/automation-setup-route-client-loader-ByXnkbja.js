@@ -1,0 +1,1 @@
+import{_ as e,y as t}from"./automation-interface-cXl05XoN.js";var n=({params:n})=>{let r=t.findById(n.automationId??``);if(!r||!e())throw new Response(null,{status:404,statusText:`Not Found`});return{automationId:r.id}};export{n as clientLoader};

@@ -1,0 +1,1 @@
+import{n as e}from"./chunk-Y2CYZVJY-DsF7k-Jl.js";import{p as t}from"./vendor~mermaid.core~xychartDiagram-GGNKY7IX~wardleyDiagram-S7YFUSEH~vennDiagram-NNMJR3RB~us~lss3z3mp-BWF7jMDv.js";var n=e((e,n)=>{let r;return n===`sandbox`&&(r=t(`#i`+e)),t(n===`sandbox`?r.nodes()[0].contentDocument.body:`body`).select(`[id="${e}"]`)},`getDiagramElement`);export{n as t};

@@ -1,0 +1,1 @@
+import{O as e}from"./vendor~entry.client~root~root-layout~index-home~index-home~home~conversation-panel~conversa~h7kxa635-DM3M6rt9.js";import{n as t}from"./use-pinned-home-route-DV4z1KBm.js";var n=()=>{let n=t();return e(n||`/ops-dashboard`)};export{n as clientLoader};

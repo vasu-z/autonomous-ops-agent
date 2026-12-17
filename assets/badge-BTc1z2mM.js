@@ -1,0 +1,1 @@
+import{t as e}from"./utils-C6sL_g73.js";import{a as t}from"./vendor-motion-DV3UgbzS.js";var n=t();function r({children:t,className:r,...i}){return(0,n.jsx)(`span`,{className:e(`text-sm leading-4 text-on-accent font-semibold tracking-tighter bg-primary p-1 rounded-full`,r),...i,children:t})}export{r as t};

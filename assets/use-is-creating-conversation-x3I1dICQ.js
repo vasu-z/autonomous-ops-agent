@@ -1,0 +1,1 @@
+import{t as e}from"./useMutationState-B8hjvj3b.js";import{n as t}from"./navigation-context-c_Y3kXmN.js";var n=()=>{let n=t(),r=e({mutationKey:[`create-conversation`]}),{isNavigating:i}=n;return r>0||i};export{n as t};

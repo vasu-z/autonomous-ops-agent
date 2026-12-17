@@ -1,0 +1,1 @@
+import{t as e}from"./useMutation-DKB-r6DK.js";import{t}from"./secrets-service-iD8SWQQi.js";var n=()=>e({mutationFn:({name:e,value:n,description:r})=>t.createSecret(e,n,r)});export{n as t};

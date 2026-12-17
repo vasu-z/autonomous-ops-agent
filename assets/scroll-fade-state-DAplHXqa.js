@@ -1,0 +1,1 @@
+function e(e){let{scrollLeft:t,scrollWidth:n,clientWidth:r}=e,i=n-r,a=i>1;return{left:a&&t>1,right:a&&t<i-1}}function t(e){let{scrollTop:t,scrollHeight:n,clientHeight:r}=e,i=n-r,a=i>1;return{top:a&&t>1,bottom:a&&t<i-1}}export{t as n,e as t};

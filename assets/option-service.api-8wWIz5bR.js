@@ -1,0 +1,1 @@
+import{K as e}from"./query-client-config-C1XrJgHl.js";var t=class{static async getConfig(){return await e(),{feature_flags:{hide_llm_settings:!1,hide_users_page:!0},providers_configured:[],maintenance_start_time:null,recaptcha_site_key:null,faulty_models:[],error_message:null,updated_at:new Date().toISOString()}}};export{t};

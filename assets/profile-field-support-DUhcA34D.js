@@ -1,0 +1,1 @@
+import{n as e}from"./active-store-Dht-_-mm.js";function t(){return e().backend.kind!==`cloud`}function n(){return e().backend.kind!==`cloud`}function r(){return e().backend.kind!==`cloud`}function i(){return e().backend.kind!==`cloud`}function a(){return e().backend.kind!==`cloud`}export{r as a,i,a as n,t as r,n as t};

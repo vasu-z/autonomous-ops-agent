@@ -1,0 +1,1 @@
+var e={github:`github`,gitlab:`gitlab`,bitbucket:`bitbucket`,bitbucket_data_center:`bitbucket_data_center`,azure_devops:`azure_devops`,forgejo:`forgejo`},t=t=>typeof t==`string`&&Object.hasOwn(e,t);export{t as n,e as t};

@@ -1,0 +1,1 @@
+import{_ as e}from"./automation-interface-cXl05XoN.js";var t=()=>{if(!e())throw new Response(null,{status:404,statusText:`Not Found`});return null};export{t as clientLoader};

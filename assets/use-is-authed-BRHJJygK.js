@@ -1,0 +1,1 @@
+import{t as e}from"./vendor~entry.client~root~root-layout~index-home~home~conversation-panel~conversation~launch~gxz1pj6f-CHADvhJ3.js";var t=()=>e({queryKey:[`user`,`authenticated`],queryFn:async()=>!0,staleTime:3e5,gcTime:9e5,retry:!1,meta:{disableToast:!0}});export{t};
