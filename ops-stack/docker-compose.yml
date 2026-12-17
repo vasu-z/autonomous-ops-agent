@@ -1,0 +1,15 @@
+version: "3.8"
+services:
+  ops-bridge:
+    build: ./bridge
+    ports:
+      - "8765:8765"
+    volumes:
+      - ./buggy-demo:/workspace/buggy-demo
+      - ./mini-swe-agent:/workspace/mini-swe-agent
+      - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      - PYTHONDONTWRITEBYTECODE=1
+      - BRIDGE_PORT=8765
+      - DEMO_REPO_PATH=/workspace/buggy-demo
+      - MINI_SWE_AGENT_PATH=/workspace/mini-swe-agent

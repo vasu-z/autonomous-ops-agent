@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: openhands-autonomous-ops
+    runtime: docker
+    dockerfilePath: ./ops-stack/Dockerfile.cloud
+    plan: free
+    envVars:
+      - key: PORT
+        value: "8765"
+      - key: DEMO_REPO_PATH
+        value: /app/ops-stack/buggy-demo
+    healthCheckPath: /health

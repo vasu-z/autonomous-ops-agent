@@ -1,0 +1,35 @@
+rules:
+  - id: block-dangerous-rm
+    patterns:
+      - pattern: |
+          os.system("rm -rf ...")
+      - pattern: |
+          subprocess.run(["rm", "-rf", ...], ...)
+    message: "Dangerous rm -rf detected - blocked by guardrails"
+    severity: ERROR
+    languages: [python]
+    metadata:
+      category: security
+      
+  - id: block-eval
+    pattern: eval(...)
+    message: "eval() usage detected - blocked by guardrails"
+    severity: ERROR
+    languages: [python]
+    
+  - id: block-exec-dangerous
+    pattern: exec(...)
+    message: "exec() usage - review required"
+    severity: WARNING
+    languages: [python]
+    
+  - id: hardcoded-secret-pattern
+    patterns:
+      - pattern: |
+          $KEY = "..."
+      - metavariable-regex:
+          metavariable: $KEY
+          regex: ".*(password|secret|token|api_key|apikey).*"
+    message: "Potential hardcoded secret detected"
+    severity: WARNING
+    languages: [python]

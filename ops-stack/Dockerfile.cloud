@@ -1,0 +1,35 @@
+# Unified Cloud / Mobile-Accessible Deployment Image
+# Builds OpenHands Agent Canvas SPA + runs Autonomous Ops FastAPI Bridge on $PORT
+FROM node:24-slim AS frontend-builder
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY . .
+ENV VITE_MOCK_API=true
+ENV VITE_MOBILE_STANDALONE=true
+RUN npm run build
+
+FROM python:3.12-slim
+WORKDIR /app
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY ops-stack/bridge/requirements.txt /app/ops-stack/bridge/requirements.txt
+RUN pip install --no-cache-dir -r /app/ops-stack/bridge/requirements.txt pytest semgrep
+
+COPY ops-stack /app/ops-stack
+COPY --from=frontend-builder /app/build /app/build
+
+# Initialize git identity & buggy-demo repo if needed
+RUN git config --global user.email "agent@ops.local" && \
+    git config --global user.name "Ops Agent"
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV PORT=8765
+ENV DEMO_REPO_PATH=/app/ops-stack/buggy-demo
+
+EXPOSE 8765
+CMD ["python", "ops-stack/bridge/main.py"]
